@@ -1,0 +1,20 @@
+# Node.js .gitignore
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependency directories
+node_modules/
+
+# Build directories
+dist/
+built/
+
+# Environment variables
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
